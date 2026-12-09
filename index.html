@@ -412,7 +412,7 @@ body.light select { background: #fff; border-color: var(--b2); color: var(--t1);
 .ibl { min-width: 140px; width: 140px; max-width: 200px; }
 .ihp { min-width: 118px; width: 118px; max-width: 160px; }
 .ipk { width: 136px; }
-.iid { width: 66px; max-width: 66px; }
+.iid { width: 74px; max-width: 74px; }
 input[data-minw] { transition: width .12s ease; }
 tbody td:first-child { width: 30px; }
 table { table-layout: auto; }
@@ -1173,21 +1173,21 @@ gpon-onu_1/5/8:103&#9;ZTEG...&#9;816805981@bms.wifian.net.id"></textarea>
 
 <script>
 var S={
-  cilacap:{l:"Cilacap",pfx:"81690",dom:"@clp.wifian.net.id",vp:301,vh:300,pro:"pppoe",f:"clp",suf:"",ac:"config t",
-    info:[["VLAN PPPoE","301"],["VLAN HS","300"],["Profile","pppoe"],["Domain","@clp.wifian.net.id"],["Prefix","81690..."]],
-    hint:"Prefix ID 81690 | @clp.wifian.net.id | Contoh: 816900437 cukup isi 0437"},
-  karangputat:{l:"Karangputat",pfx:"81680",dom:"@clp.wifian.net.id",vp:137,vh:300,pro:"PPPOE137",f:"clp",suf:"",ac:"config t",
-    info:[["VLAN PPPoE","137"],["VLAN HS","300"],["Profile","PPPOE137"],["Domain","@clp.wifian.net.id"],["Prefix","81680..."]],
-    hint:"Prefix ID 81680 | @clp.wifian.net.id | Contoh: 816800211 cukup isi 0211"},
-  banyumas:{l:"Banyumas",pfx:"81680",dom:"@bms.wifian.net.id",f:"bms",suf:"",ac:"conf t",
-    info:[["VLAN PPPoE","Dinamis"],["VLAN HS","Dinamis"],["Profile","Dinamis"],["Domain","@bms.wifian.net.id"],["Prefix","81680..."]],
-    hint:"Prefix ID 81680 | @bms.wifian.net.id | VLAN & Profile otomatis dari ID. Kolom VLAN bisa diisi manual untuk override."},
-  rowokele:{l:"Rowokele",pfx:"54320",dom:"@rkw.wifian.net.id",vp:302,pro:"PPPOE302",f:"rkw",suf:"@RKW",ac:"config t",
-    info:[["VLAN PPPoE","302"],["Profile","PPPOE302"],["Domain","@rkw.wifian.net.id"],["Prefix","54320..."]],
-    hint:"Prefix ID 54320 | @rkw.wifian.net.id | Contoh: 543201205 cukup isi 1205"},
-  kebumen:{l:"Kebumen",pfx:"54310",dom:"@kbm.wifian.net.id",vp:300,pro:"PPPOE300",f:"rkw",suf:"@KBM",ac:"config t",
-    info:[["VLAN PPPoE","300"],["Profile","PPPOE300"],["Domain","@kbm.wifian.net.id"],["Prefix","54310..."]],
-    hint:"Prefix ID 54310 | @kbm.wifian.net.id | Contoh: 543101451 cukup isi 1451"},
+  cilacap:{l:"Cilacap",pfx:"8169",dom:"@clp.wifian.net.id",vp:301,vh:300,pro:"pppoe",f:"clp",suf:"",ac:"config t",
+    info:[["VLAN PPPoE","301"],["VLAN HS","300"],["Profile","pppoe"],["Domain","@clp.wifian.net.id"],["Prefix","8169..."]],
+    hint:"Prefix ID 8169 | @clp.wifian.net.id | Contoh: 816900437 cukup isi 00437"},
+  karangputat:{l:"Karangputat",pfx:"8168",dom:"@clp.wifian.net.id",vp:137,vh:300,pro:"PPPOE137",f:"clp",suf:"",ac:"config t",
+    info:[["VLAN PPPoE","137"],["VLAN HS","300"],["Profile","PPPOE137"],["Domain","@clp.wifian.net.id"],["Prefix","8168..."]],
+    hint:"Prefix ID 8168 | @clp.wifian.net.id | Contoh: 816800211 cukup isi 00211"},
+  banyumas:{l:"Banyumas",pfx:"8168",dom:"@bms.wifian.net.id",f:"bms",suf:"",ac:"conf t",
+    info:[["VLAN PPPoE","Dinamis"],["VLAN HS","Dinamis"],["Profile","Dinamis"],["Domain","@bms.wifian.net.id"],["Prefix","8168..."]],
+    hint:"Prefix ID 8168 | @bms.wifian.net.id | VLAN & Profile otomatis dari ID. Kolom VLAN bisa diisi manual untuk override."},
+  rowokele:{l:"Rowokele",pfx:"5432",dom:"@rkw.wifian.net.id",vp:302,pro:"PPPOE302",f:"rkw",suf:"@RKW",ac:"config t",
+    info:[["VLAN PPPoE","302"],["Profile","PPPOE302"],["Domain","@rkw.wifian.net.id"],["Prefix","5432..."]],
+    hint:"Prefix ID 5432 | @rkw.wifian.net.id | Contoh: 543201205 cukup isi 01205"},
+  kebumen:{l:"Kebumen",pfx:"5431",dom:"@kbm.wifian.net.id",vp:300,pro:"PPPOE300",f:"rkw",suf:"@KBM",ac:"config t",
+    info:[["VLAN PPPoE","300"],["Profile","PPPOE300"],["Domain","@kbm.wifian.net.id"],["Prefix","5431..."]],
+    hint:"Prefix ID 5431 | @kbm.wifian.net.id | Contoh: 543101451 cukup isi 01451"},
   custom:{l:"Custom",pfx:"",dom:"",vp:"",vh:"",pro:"",f:"clp",suf:"",ac:"config t",
     info:[],
     hint:"Isi parameter konfigurasi secara manual di bawah ini"}
@@ -1200,7 +1200,7 @@ var CC=[
   {k:"oo",l:"Old ONU(pindah)",p:"10",c:"io"},
   {k:"sn",l:"SN ONT",p:"ZTEGXXXXXX",c:"isn",rq:1,minw:145},
   {k:"nama",l:"Nama Pelanggan",p:"MARYULI",c:"ina",rq:1,minw:165},
-  {k:"suf",l:"ID (suffix)",p:"0437",c:"iid",rq:1,id:1},
+  {k:"suf",l:"ID (suffix)",p:"00437",c:"iid",rq:1,id:1},
   {k:"alamat",l:"Alamat Lengkap",p:"DESA KARANGTAWANG RT 003 RW 004",c:"iad",rq:1,minw:250},
   {k:"paket",l:"Paket",c:"ipk",rq:1,sel:1},
   {k:"ot",l:"Tipe ONT",tgl:1}
@@ -1214,7 +1214,7 @@ var RC=[
   {k:"nama",l:"Nama Pelanggan",p:"WIRATAMA AJI",c:"ina",rq:1,minw:165},
   {k:"nohp",l:"No HP",p:"0858...",c:"ihp",rq:1,minw:125},
   {k:"perum",l:"Perumahan/Alamat",p:"RT 003 DESA ...",c:"iad",rq:1,minw:195},
-  {k:"suf",l:"ID (suffix)",p:"1205",c:"iid",rq:1,id:1},
+  {k:"suf",l:"ID (suffix)",p:"01205",c:"iid",rq:1,id:1},
   {k:"paket",l:"Paket",c:"ipk",rq:1,sel:1},
   {k:"ot",l:"Tipe ONT",tgl:1}
 ];
@@ -1238,7 +1238,7 @@ function savePH(site,key,val){
   try{localStorage.setItem("ph_"+site,JSON.stringify(sitePH[site]));}catch(e){}
 }
 function getPH(key,defPh){return sitePH[cur][key]||defPh;}
-function getPfx(){if(cur!=="custom")return S[cur].pfx;var f=S[cur].f;if(f==="kbm")return "54310";if(f==="rkw")return "54320";return "81680";}
+function getPfx(){if(cur!=="custom")return S[cur].pfx;var f=S[cur].f;if(f==="kbm")return "5431";if(f==="rkw")return "5432";if(f==="clp")return "8169";return "8168";}
 function gc(){var f=S[cur].f;return(f==="rkw"||f==="kbm")?RC:CC;}
 function fid(r){return getPfx()+(r.suf||"");}
 function u_(s){return(s||"").toUpperCase();}
@@ -1434,7 +1434,7 @@ function aCard(row,idx,pfx){
   }
   h2+="<div class='fg full'><div class='fl rq'>ID Pelanggan (suffix)</div>";
   h2+="<div class='idw'><span class='idp'>"+pfx+"</span>";
-  h2+="<input type='text' data-id='"+rid+"' data-key='suf' value='"+xe(row.suf)+"' placeholder='"+xe(sitePH[cur].suf||(rkw?"1205":"0437"))+"' oninput='uc(this)'></div></div>";
+  h2+="<input type='text' data-id='"+rid+"' data-key='suf' value='"+xe(row.suf)+"' placeholder='"+xe(sitePH[cur].suf||(rkw?"01205":"00437"))+"' oninput='uc(this)'></div></div>";
   if(bms){
     h2+="<div class='fg'><div class='fl' style='color:#f9a825;font-size:11px'>VLAN PPPoE <small>(override, kosong=auto)</small></div><input type='text' data-id='"+rid+"' data-key='vp' value='"+xe(row.vp)+"' placeholder='Auto' style='width:70px' title='Isi manual jika VLAN tidak sesuai range otomatis' oninput='uc(this)'></div>";
   }
@@ -1738,7 +1738,7 @@ function cpyPP(btn){
   navigator.clipboard.writeText(pp).then(function(){
     var o=btn.innerHTML;
     btn.innerHTML="&#10003; Tersalin!";btn.classList.add("ok");
-    showToast("PPPOE disalin: <strong>"+pp+"</strong>","ok",2000);
+    showToast("PPPOE disalin: <strong>"+xe(pp)+"</strong>","ok",2000);
     setTimeout(function(){btn.innerHTML=o;btn.classList.remove("ok");},1500);
   }).catch(function(){showToast("Gagal menyalin","err",2000);});
 }
@@ -1978,6 +1978,25 @@ function confirmModal(){
 
 // ── TOAST NOTIFICATION ──
 var _toastId=0;
+var _toastSweep=null;
+function _sweepToasts(){
+  var wrap=document.getElementById("toast-wrap");
+  if(!wrap||!wrap.children.length){
+    if(_toastSweep){clearInterval(_toastSweep);_toastSweep=null;}
+    return;
+  }
+  var now=Date.now();
+  Array.prototype.slice.call(wrap.children).forEach(function(el){
+    var exp=el._expireAt||0;
+    if(exp&&now>=exp){
+      if(now>=exp+500){
+        if(el.parentNode)el.remove();
+      }else{
+        closeToast(el.id);
+      }
+    }
+  });
+}
 function showToast(msg,type,dur){
   type=type||"info"; dur=dur||4000;
   var icons={err:"&#10060;",ok:"&#9989;",info:"&#8505;&#65039;",warn:"&#9888;&#65039;"};
@@ -1988,6 +2007,7 @@ function showToast(msg,type,dur){
   var div=document.createElement("div");
   div.className="toast toast-"+type;
   div.id=id;
+  div._expireAt=Date.now()+dur;
   div.style.setProperty("--dur",(dur/1000)+"s");
   div.innerHTML="<span class='toast-icon'>"+icons[type]+"</span>"+
     "<div class='toast-body'>"+
@@ -1996,16 +2016,28 @@ function showToast(msg,type,dur){
     "<div class='toast-bar'></div></div>"+
     "<button class='toast-close' onclick='closeToast(\""+id+"\")'>&#215;</button>";
   wrap.appendChild(div);
+  var bar=div.querySelector(".toast-bar");
+  if(bar){
+    bar.addEventListener("animationend",function(){closeToast(id);},{once:true});
+  }
   setTimeout(function(){closeToast(id);},dur);
+  if(!_toastSweep){
+    _toastSweep=setInterval(_sweepToasts,500);
+  }
 }
 function closeToast(id){
   try {
     var el=document.getElementById(id);
     if(!el)return;
+    if(el.dataset.closing==="1")return;
+    el.dataset.closing="1";
     el.classList.add("out");
-    setTimeout(function(){ if(el && el.parentNode) el.remove(); }, 250);
+    el.addEventListener("animationend",function(){if(el&&el.parentNode)el.remove();},{once:true});
+    setTimeout(function(){if(el&&el.parentNode)el.remove();},250);
   } catch(e) {}
 }
+document.addEventListener("visibilitychange",function(){if(!document.hidden)_sweepToasts();});
+window.addEventListener("focus",_sweepToasts);
 
 // ── PINDAH VLAN MASAL ──
 function doMigTab(){
