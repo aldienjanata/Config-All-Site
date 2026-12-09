@@ -783,7 +783,7 @@ body.light .theme-btn    { color: #64748b; border-color: rgba(0,0,0,.15); backgr
 }
 .toast {
   display: flex; align-items: flex-start; gap: 12px;
-  min-width: 300px; max-width: 480px;
+  min-width: min(300px, calc(100vw - 24px)); max-width: min(480px, calc(100vw - 24px));
   padding: 13px 16px;
   background: var(--s4);
   border: 1px solid var(--b2);
@@ -798,9 +798,10 @@ body.light .theme-btn    { color: #64748b; border-color: rgba(0,0,0,.15); backgr
 .toast-body { flex: 1; }
 .toast-title { font-weight: 700; color: var(--t1); font-size: 13px; margin-bottom: 2px; }
 .toast-msg   { color: var(--t3); font-size: 12px; }
+.toast-msg code { font-family: var(--mono); background: rgba(59,130,246,.15); color: var(--t1); padding: 0 4px; border-radius: 3px; font-size: 11px; }
 .toast-close {
   background: none; border: none; color: var(--t4);
-  cursor: pointer; font-size: 16px; padding: 0; line-height: 1;
+  cursor: pointer; font-size: 18px; padding: 0 2px; line-height: 1;
   flex-shrink: 0; transition: color .15s;
 }
 .toast-close:hover { color: var(--t2); }
@@ -2038,6 +2039,36 @@ function closeToast(id){
 }
 document.addEventListener("visibilitychange",function(){if(!document.hidden)_sweepToasts();});
 window.addEventListener("focus",_sweepToasts);
+(function initUpdateNotif(){
+  var key="upd_notif_4digit_v1";
+  var closedCount=0;
+  try{closedCount=parseInt(localStorage.getItem(key)||"0",10)||0;}catch(e){}
+  if(closedCount>=2)return;
+  var wrap=document.getElementById("toast-wrap");
+  if(!wrap)return;
+  var div=document.createElement("div");
+  div.className="toast toast-info";
+  div.id="update-info-notif";
+  div.innerHTML="<span class='toast-icon'>&#128226;</span>"+
+    "<div class='toast-body'>"+
+    "<div class='toast-title'>Info Update Terbaru</div>"+
+    "<div class='toast-msg' style='line-height:1.5'>"+
+    "&bull; <strong>Prefix ID semua site kini 4 digit</strong> (Banyumas <code>8168</code>, Cilacap <code>8169</code>, Karangputat <code>8168</code>, Rowokele <code>5432</code>, Kebumen <code>5431</code>) &mdash; isi 5 digit suffix terakhir.<br>"+
+    "&bull; <strong>Perbaikan notifikasi</strong> agar otomatis hilang setelah menyalin/generate."+
+    "</div></div>"+
+    "<button class='toast-close' title='Tutup' aria-label='Tutup'>&#215;</button>";
+  var btn=div.querySelector(".toast-close");
+  if(btn){
+    btn.addEventListener("click",function(){
+      try{
+        var curCnt=parseInt(localStorage.getItem(key)||"0",10)||0;
+        localStorage.setItem(key,String(curCnt+1));
+      }catch(e){}
+      closeToast("update-info-notif");
+    });
+  }
+  wrap.appendChild(div);
+})();
 
 // ── PINDAH VLAN MASAL ──
 function doMigTab(){
